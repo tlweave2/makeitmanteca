@@ -465,6 +465,33 @@ h4 { font-size: 1.05rem; }
   font-size: 0.86rem; color: rgba(255, 255, 255, 0.6); text-align: center;
 }
 
+/* ---------- seasonal: Support Local holiday wheels ------------------------ */
+
+.holidayIntro { align-items: center; }
+.holidayPoster { margin: 0; }
+.holidayPoster img {
+  width: 100%; max-width: 520px; height: auto; display: block; margin: 0 auto;
+  border-radius: 16px; border: 1px solid var(--line);
+}
+.holidayJump { margin: 0 0 1.4em; padding-left: 1.2em; }
+.holidayJump li { margin-bottom: 0.4em; }
+.holidayJump a { color: var(--crimson); font-weight: 600; }
+.holidayTagline { font-weight: 800; text-transform: uppercase; letter-spacing: 0.02em; }
+
+.wheelGrid {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 34px; margin-top: 2.4em;
+}
+.wheelCard {
+  background: var(--paper); border: 1px solid var(--line); border-radius: 16px;
+  padding: 22px 22px 16px; scroll-margin-top: 90px;
+}
+.wheelCard h3 { margin: 0 0 0.2em; }
+.wheelCard p { margin: 0 0 1em; color: var(--gray); }
+.wheelCard iframe { display: block; }
+/* five wheels in two columns: centre the lone fifth */
+.wheelCard:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 17px); }
+
 /* ---------- responsive -------------------------------------------------- */
 
 @media (max-width: 980px) {
@@ -500,6 +527,10 @@ h4 { font-size: 1.05rem; }
   .heroLogo img { max-width: 220px; }
   .heroStrip img { min-height: 130px; }
   .heroBanner { padding: 40px var(--gutter); }
+
+  .wheelGrid { grid-template-columns: 1fr; gap: 26px; }
+  .wheelCard:last-child:nth-child(odd) { width: auto; justify-self: stretch; }
+  .wheelCard { padding: 18px 16px 12px; }
 
   .videoGrid { grid-template-columns: 1fr; }
   .featureRow, .featureRow--flip { grid-template-columns: 84px 1fr; gap: 22px; }
