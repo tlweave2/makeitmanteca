@@ -299,6 +299,8 @@ h4 { font-size: 1.05rem; }
   max-height: 84px; width: auto; max-width: 100%;
 }
 
+/* white artwork needs a dark ground */
+.logoWall img.onDark { background: var(--navy); padding: 16px 20px; border-radius: 10px; width: 220px; }
 .logoName {
   font-weight: 700; font-size: 1.05rem; color: var(--ink); text-align: center;
 }
